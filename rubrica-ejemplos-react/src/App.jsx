@@ -153,7 +153,7 @@ function App() {
       <header>
         <h1>Ejemplos basicos de manejo de estado en React</h1>
         <p>
-          App sencilla para la tarea: state, manejador de estados, Redux y
+           state, manejador de estados, Redux y
           Zustand.
         </p>
       </header>
