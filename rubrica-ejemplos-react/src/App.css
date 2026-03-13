@@ -1,0 +1,68 @@
+.layout {
+  width: min(1040px, 92vw);
+  margin: 0 auto;
+  padding: 2rem 0 3rem;
+}
+
+header {
+  margin-bottom: 1.5rem;
+}
+
+.grid {
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.card {
+  background: #ffffff;
+  border: 1px solid #d5dee8;
+  border-radius: 12px;
+  padding: 1rem;
+  box-shadow: 0 8px 20px rgba(20, 30, 70, 0.06);
+}
+
+.controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-top: 0.75rem;
+}
+
+.controls input {
+  flex: 1;
+  min-width: 200px;
+  border: 1px solid #b9c7d6;
+  border-radius: 8px;
+  padding: 0.55rem 0.7rem;
+}
+
+.controls button {
+  border: none;
+  border-radius: 8px;
+  background: #1368ce;
+  color: #ffffff;
+  padding: 0.55rem 0.8rem;
+  cursor: pointer;
+}
+
+.result {
+  margin-top: 0.75rem;
+  font-weight: 600;
+}
+
+.task-list {
+  margin: 0.8rem 0 0;
+  padding-left: 1.2rem;
+}
+
+.done {
+  text-decoration: line-through;
+  color: #6d7b88;
+}
+
+@media (max-width: 880px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+}

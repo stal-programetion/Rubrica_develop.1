@@ -1,0 +1,40 @@
+:root {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  line-height: 1.45;
+  color: #18212b;
+  background: linear-gradient(180deg, #eef5fb 0%, #ffffff 40%);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
+
+h1,
+h2,
+p {
+  margin: 0;
+}
+
+h1 {
+  font-size: clamp(1.4rem, 1.3rem + 1vw, 2rem);
+  margin-bottom: 0.5rem;
+}
+
+h2 {
+  margin-bottom: 0.5rem;
+}
+
+p {
+  margin-top: 0.35rem;
+}
+
+code {
+  background: #eef2f6;
+  border-radius: 6px;
+  padding: 0.1rem 0.4rem;
+  margin: 0 0.1rem;
+}
